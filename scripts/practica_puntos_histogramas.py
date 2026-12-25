@@ -238,7 +238,7 @@ def main():
     #         - Confirma que hay 6 gráficos en figuras/.
     # ------------------------------------------------------------------
 
-    print(f"Listo: revisa los gráficos en {SALIDA}/")
+    print(f"Listo: revisa los graficos en {SALIDA}/")
 
     for bins in (10, 20, 40):
         conteos, _ = np.histogram(valores, bins=bins, range=(valores.min(), valores.max()))
@@ -252,10 +252,10 @@ def main():
     print(ventas.nlargest(3, "ventas")[cols].to_string(index=False))
 
     archivos = sorted(SALIDA.glob("*.png"))
-    print(f"Gráficos en {SALIDA}/: {len(archivos)} ({[p.name for p in archivos]})")
-    assert len(archivos) == 6, f"Se esperaban 6 gráficos PNG, pero hay {len(archivos)}"
+    print(f"Graficos en {SALIDA}/: {len(archivos)} ({[p.name for p in archivos]})")
+    assert len(archivos) == 6, f"Se esperaban 6 graficos PNG, pero hay {len(archivos)}"
 
-    print(f"Listo: revisa los gráficos en {SALIDA}/")
+    print(f"Listo: revisa los graficos en {SALIDA}/")
 
 
 if __name__ == "__main__":
